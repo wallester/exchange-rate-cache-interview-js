@@ -1,0 +1,6 @@
+{
+  "name": "exchange-rate-cache-interview",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" }
+}

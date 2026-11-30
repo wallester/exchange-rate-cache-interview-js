@@ -1,0 +1,22 @@
+{
+  "name": "JavaScript / Node.js 24 Exchange Rate Cache",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "node",
+  "hostRequirements": {
+    "cpus": 2
+  },
+  "forwardPorts": [
+    8080
+  ],
+  "portsAttributes": {
+    "8080": {
+      "label": "Exchange Rate API",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "node --version && make check",
+  "waitFor": "postCreateCommand",
+  "postAttachCommand": "code --reuse-window README.md"
+}
